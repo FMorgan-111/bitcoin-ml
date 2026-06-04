@@ -1,0 +1,9 @@
+*.pyc
+__pycache__/
+.env
+data/glove.twitter.27B.100d.txt
+data/*.keras
+data/*.pickle
+data/scraped_twitter.csv
+data/btcTweetWithSentiment.csv
+data/preprocessedCorpus.csv
